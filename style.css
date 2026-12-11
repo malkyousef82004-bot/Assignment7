@@ -1,0 +1,14 @@
+body {
+    padding-top: 56px;
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+    filter: brightness(65%);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
